@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f3c6b8, #e89c9c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #2575fc;
+    color: white;
+}
+
+.filters {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.filters button {
+    flex: 1;
+    background: #ddd;
+    color: black;
+}
+
+.filters button.active {
+    background: #2575fc;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f4f4;
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.task-buttons button {
+    padding: 5px 7px;
+    font-size: 13px;
+}
+
+.task-buttons button:nth-child(1) {
+    background: green;
+}
+
+.task-buttons button:nth-child(2) {
+    background: orange;
+}
+
+.task-buttons button:nth-child(3) {
+    background: red;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.edit-input {
+    flex: 1;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.task-counter {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
